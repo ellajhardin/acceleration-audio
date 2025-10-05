@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acceleration Audio | The global leader in accelerating music</title>
+
+    <link rel="stylesheet" href="output.css" />
+  </head>
+
+
+  <body class="bg-gray-700">
+    <h1 class="text-7xl text-center text-white p-10">Acceleration Audio</h1>
+
+    <div class="text-center text-white text-2xl pt-6">
+      <span id="songTitle">No song playing</span>
+    </div>
+
+    <audio id="audioPlayer" class="p-10 h-30 w-1/2 justify-center hidden" controls></audio>
+
+    <div class="flex justify-center p-20">
+      <button id="playButton">
+        <i data-lucide="play" class="text-white text-center fill-transparent h-20 w-20 "></i>
+      </button>
+    </div>
+
+    <div class="flex justify-center gap-10 pb-30">
+      <button id="prevButton">
+        <i data-lucide="skip-back" class="text-white fill-transparent h-10 w-10 "></i>
+      </button>
+
+      <button id="pauseButton">
+        <i data-lucide="pause" class="text-white fill-transparent h-10 w-10 "></i>
+      </button>
+      
+      <button id="skipButton">
+        <i data-lucide="skip-forward" class="text-white fill-transparent h-10 w-10 "></i>
+      </button>
+
+    </div>
+
+
+    <p>
+      <progress id="progress" value="0" max="1" style="width:100%"></progress>
+
+      <div id="custom-progress" class="w-full h-8 bg-amber-100 trasition-all">
+        <div id="custom-progress-bar" class="w-0 h-8 bg-amber-500 z-10"></div>
+      </div>
+    </p>
+
+    <script src="main.js"></script>
+    <script src="node_modules/lucide/dist/umd/lucide.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
